@@ -1,5 +1,7 @@
 # Magnus Email Agent
 
+Built by Udemba Obinna (Magnus). This agent only creates drafts for review. It never sends emails on its own.
+
 An AI agent that reads Magnus's Gmail inbox and drafts short, professional replies to video-editing clients — it never sends anything.
 It skips newsletters, flags suspicious emails, marks decisions it can't make with [ASK MAGNUS], and saves a dated summary of each run in `output/`.
 
